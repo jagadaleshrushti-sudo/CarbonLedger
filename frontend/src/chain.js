@@ -33,7 +33,7 @@ export function demoWallet(provider, index) {
   return wallet.connect(provider);
 }
 
-// 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 -> 0xf39F…81F0? 
+// 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 -> 0xf39F…2266
 export function short(address) {
   if (!address) return "";
   return `${address.slice(0, 6)}…${address.slice(-4)}`;
